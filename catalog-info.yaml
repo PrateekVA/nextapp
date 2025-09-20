@@ -7,5 +7,5 @@ metadata:
     github.com/project-slug: PrateekVA/nextapp
 spec:
   type: service
-  owner: john@example.com
+  owner: development
   lifecycle: experimental
