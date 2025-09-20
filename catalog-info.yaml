@@ -5,6 +5,7 @@ metadata:
   description: This is Flipkart clone using next.js.
   annotations:
     github.com/project-slug: PrateekVA/nextapp
+    backstage.io/techdocs-ref: dir:.
 spec:
   type: service
   owner: development
