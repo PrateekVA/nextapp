@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: nextapp
+  description: This is Flipkart clone using next.js.
+  annotations:
+    github.com/project-slug: PrateekVA/nextapp
+spec:
+  type: service
+  owner: john@example.com
+  lifecycle: experimental
